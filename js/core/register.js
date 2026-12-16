@@ -1,0 +1,1 @@
+(function(){var D=window.ISU,V=D&&D.vitamins;if(!D)return;D.home.hero.cta=D.home.finalCta=D.cart.emptyCta=["Купить","shop.html"];D.checkout.emptyCta=[D.checkout.emptyCta[0],"shop.html"];if(!V)return;V.order.forEach(function(id){var v=V[id];if(typeof v.price==="number"&&v.price>0)D.products[id]=Object.assign(v,{cartVariant:v.format})})})();
